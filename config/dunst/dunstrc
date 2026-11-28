@@ -1,5 +1,5 @@
 [global]
-    font = Source Code Pro Regular 9
+    font = SF Pro Display Regular 11
 
     # Allow a small subset of html markup in notifications and formats:
     #   <b>bold</b>

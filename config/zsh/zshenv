@@ -2,6 +2,8 @@ export PAGER="less"
 export EDITOR="nvim"
 export VISUAL="$EDITOR"
 
+export DOCKER_HOST=unix:///run/user/1000/docker.sock
+
 # Only set SSH_AUTH_SOCK to GCR if it actually exists (makes it portable to other non-GNOME systems)
 if [[ -n "$XDG_RUNTIME_DIR" && -S "$XDG_RUNTIME_DIR/gcr/ssh" ]]; then
     export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/gcr/ssh"

@@ -17,6 +17,17 @@ LINKS=(
     "${REPO}/config/hyprland:${HOME}/.config/hypr"
     "${REPO}/config/waybar:${HOME}/.config/waybar"
     "${REPO}/config/mpv:${HOME}/.config/mpv"
+    "${REPO}/config/kitty:${HOME}/.config/kitty"
+    "${REPO}/config/rofi:${HOME}/.config/rofi"
+    "${REPO}/config/dunst:${HOME}/.config/dunst"
+    "${REPO}/config/environment.d:${HOME}/.config/environment.d"
+    "${REPO}/config/zsh/zshrc:${HOME}/.zshrc"
+    "${REPO}/config/zsh/zprofile:${HOME}/.zprofile"
+    "${REPO}/config/zsh/zshenv:${HOME}/.zshenv"
+    "${REPO}/config/gnupg/gpg-agent.conf:${HOME}/.gnupg/gpg-agent.conf"
+    "${REPO}/config/gitconfig:${HOME}/.gitconfig"
+    "${REPO}/config/btop/btop.conf:${HOME}/.config/btop/btop.conf"
+    "${REPO}/config/htop/htoprc:${HOME}/.config/htop/htoprc"
 )
 
 apply_links() {

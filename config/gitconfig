@@ -1,0 +1,8 @@
+[user]
+	name = Kyuzial
+	email = kyuzial@protonmail.com
+[pull]
+	rebase = true
+[credential]
+	helper = cache --timeout 21600
+	helper = oauth

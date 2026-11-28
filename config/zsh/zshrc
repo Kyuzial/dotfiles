@@ -13,7 +13,6 @@ source "$HOME/.zinit/bin/zinit.zsh"
 
 # Load Oh My Zsh libraries
 zinit wait lucid for \
-	OMZL::compfix.zsh \
 	OMZL::completion.zsh \
 	OMZL::correction.zsh \
 	OMZL::directories.zsh
@@ -58,9 +57,8 @@ zstyle ':completion:*:descriptions' format '-- %d --'
 HISTFILE=~/.zsh_history
 HISTSIZE=50000
 SAVEHIST=50000
-setopt inc_append_history
+# share_history supersedes inc_append_history; hist_ignore_all_dups supersedes hist_ignore_dups
 setopt share_history
-setopt hist_ignore_dups
 setopt hist_ignore_all_dups
 setopt hist_expire_dups_first
 setopt hist_reduce_blanks
@@ -88,7 +86,9 @@ if [[ -z "$SSH_AUTH_SOCK" ]]; then
         source "$SSH_ENV" >/dev/null
     fi
     # If still no agent or agent is dead/unresponsive
-    if ! ssh-add -l &>/dev/null && (( $? == 2 )); then
+    # (ssh-add exits 2 when no agent is reachable)
+    ssh-add -l &>/dev/null
+    if (( $? == 2 )); then
         mkdir -p "$HOME/.ssh"
         ssh-agent -t 1h > "$SSH_ENV"
         source "$SSH_ENV" >/dev/null
@@ -190,3 +190,5 @@ calc() {
 
 # Prompt
 eval "$(starship init zsh)"
+
+export TF_PLUGIN_CACHE_DIR=$HOME/.terraform.d/plugin-cache
