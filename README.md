@@ -5,7 +5,7 @@
 - xorg + xressources
 - kitty
 - zsh
-- mpv
+- mpv (~/.config/mpv is a symlink to config/mpv/ in this repo — edit here, it's live)
 ## No used anymore but available in legacy folder
 - i3-gaps + i3blocks
 - compton

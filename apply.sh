@@ -16,6 +16,7 @@ REPO="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")" && pwd)"
 LINKS=(
     "${REPO}/config/hyprland:${HOME}/.config/hypr"
     "${REPO}/config/waybar:${HOME}/.config/waybar"
+    "${REPO}/config/mpv:${HOME}/.config/mpv"
 )
 
 apply_links() {
