@@ -1,19 +1,39 @@
-# Config files for : 
-- hyprland (~/.config/hypr is a symlink to config/hyprland/ in this repo — edit here, it's live)
-- waybar (~/.config/waybar is a symlink to config/waybar/ in this repo — edit here, it's live)
-- mpv (~/.config/mpv is a symlink to config/mpv/ in this repo — edit here, it's live)
-- kitty (~/.config/kitty is a symlink to config/kitty/ in this repo)
-- rofi (~/.config/rofi is a symlink to config/rofi/ in this repo)
-- dunst (~/.config/dunst is a symlink to config/dunst/ in this repo)
-- environment.d (~/.config/environment.d is a symlink to config/environment.d/ in this repo)
-- zsh (~/.zshrc, ~/.zprofile and ~/.zshenv are symlinks to config/zsh/)
-- gnupg (~/.gnupg/gpg-agent.conf is a symlink to config/gnupg/gpg-agent.conf)
-- git (~/.gitconfig is a symlink to config/gitconfig)
-- btop (~/.config/btop/btop.conf is a symlink to config/btop/btop.conf)
-- htop (~/.config/htop/htoprc is a symlink to config/htop/htoprc)
-- neovim
-- xorg + xressources
-## No used anymore but available in legacy folder
+# Dotfiles
+
+Personal config files. `apply.sh` creates the symlinks below — edit here, it's live.
+
+## Linked configs
+
+- hyprland (~/.config/hypr → config/hyprland/)
+- waybar (~/.config/waybar → config/waybar/)
+- mpv (~/.config/mpv → config/mpv/)
+- kitty (~/.config/kitty → config/kitty/)
+- rofi (~/.config/rofi → config/rofi/)
+- dunst (~/.config/dunst → config/dunst/)
+- environment.d (~/.config/environment.d → config/environment.d/)
+- zsh (~/.zshrc, ~/.zprofile, ~/.zshenv → config/zsh/)
+- gnupg (~/.gnupg/gpg-agent.conf → config/gnupg/gpg-agent.conf)
+- git (~/.gitconfig → config/gitconfig)
+- btop (~/.config/btop/btop.conf → config/btop/btop.conf)
+- htop (~/.config/htop/htoprc → config/htop/htoprc)
+
+## In the repo, not linked
+
+- nvim — old kickstart tree (Nov 2023); not linked and no ~/.config/nvim on the system
+- alacritty — alacritty is not installed
+- paru, zellij — plain copies of the live ~/.config files, not managed by apply.sh; neither binary is installed
+- waybar weather binary and utils/weather/main — unreferenced leftovers; the waybar weather module calls weather.py
+- mpv watch_later/ — runtime state, gitignored
+
+## Legacy
+
+Not used anymore, kept in legacy/.
+
 - i3-gaps + i3blocks
-- compton
 - termite
+- dunst config
+- firefox user.js
+- grub
+- wofi
+- zsh config
+- xorg (Xresources, xinitrc, xorg.conf.d)
